@@ -1,0 +1,5 @@
+### Get database
+GET http://localhost:8080/database
+
+### Get user
+GET http://localhost:8080/user
